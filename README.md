@@ -17,6 +17,12 @@ The wrapper:
 
 The project intentionally keeps the architecture simple for the first implementation version.
 
+## 1.1 Usage in the Oscillator project
+
+* Copy all the sources into the repository of the Simple Oscillator project.
+* Modify the Toplevel module with the main.
+* Care for the clock handling and the distribution to the sub modules.
+
 ---
 
 # 2. High-Level Architecture
